@@ -20,23 +20,23 @@ This repository contains my **personally written solutions** to problems from
 <!-- STATS:START -->
 ## Progress Stats
 
-**Total Questions Solved: 218**
+**Total Questions Solved: 225**
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'pie1': '#ff595e', 'pie2': '#ff924c', 'pie3': '#ffca3a', 'pie4': '#c5ca30','pie5': '#8ac926', 'pie6': '#36949d', 'pie7': '#1982c4', 'pie8': '#4267ac','pie9': '#565aa0', 'pie10': '#6a4c93', 'pie11': '#b5179e', 'pie12': '#f15bb5','pieOpacity': '1', 'pieStrokeColor': '#00000022', 'pieOuterStrokeWidth': '0'}}}%%
 pie showData
     title Questions Solved by Topic
     "DSA-DOUBT: 2-d-Array" : 6
-    "DSA-DOUBT: ARRAY Questions" : 54
-    "DSA-DOUBT: Dynamic-Prog" : 6
+    "DSA-DOUBT: ARRAY Questions" : 56
+    "DSA-DOUBT: Dynamic-Prog" : 9
     "DSA-DOUBT: Graphs" : 4
     "DSA-DOUBT: Heap" : 15
     "DSA-DOUBT: Linked-list" : 19
     "DSA-DOUBT: Number system" : 6
-    "DSA-DOUBT: Queue" : 3
+    "DSA-DOUBT: Queue" : 4
     "DSA-DOUBT: Recursion" : 7
     "DSA-DOUBT: Stacks " : 13
-    "DSA-DOUBT: Strings" : 21
+    "DSA-DOUBT: Strings" : 22
     "DSA-DOUBT: Trees" : 35
     "DSA-NO-DOUBT: 2-d-array.cpp" : 2
     "DSA-NO-DOUBT" : 9
@@ -48,23 +48,23 @@ pie showData
     "SQL: nth-heighest" : 3
 ```
 
-### DSA-DOUBT (189)
+### DSA-DOUBT (196)
 
 <div align="center">
 
 | Topic | Count |
 |---|---|
 | 2-d-Array | 6 |
-| ARRAY Questions | 54 |
-| Dynamic-Prog | 6 |
+| ARRAY Questions | 56 |
+| Dynamic-Prog | 9 |
 | Graphs | 4 |
 | Heap | 15 |
 | Linked-list | 19 |
 | Number system | 6 |
-| Queue | 3 |
+| Queue | 4 |
 | Recursion | 7 |
 | Stacks  | 13 |
-| Strings | 21 |
+| Strings | 22 |
 | Trees | 35 |
 
 </div>
