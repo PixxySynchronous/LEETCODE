@@ -42,7 +42,10 @@ class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
         unordered_map <string,vector<string>> mp; // need a data structure to store the 
-        // frequency array of each word. Since frequency array itself cant be used as a key, I will turn the frequency array to a string and use it as a key. We need to separate each entry with a character or else the frequency array {11,1} would be same as the array {1,11} (as both would become string 111)
+        // frequency array of each word. 
+        // Since frequency array itself cant be used as a key,
+        // I will turn the frequency array to a string and use it as a key.
+        // We need to separate each entry with a character or else the frequency array {11,1} would be same as the array {1,11} (as both would become string 111)
         vector<vector<string>> ans; 
         vector<string> set; 
         for (const string &s: strs){ //avoids copying string, uses the original string
