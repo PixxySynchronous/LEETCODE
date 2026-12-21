@@ -20,13 +20,13 @@ This repository contains my **personally written solutions** to problems from
 <!-- STATS:START -->
 ## Progress Stats
 
-**Total Questions Solved: 231**
+**Total Questions Solved: 233**
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'pie1': '#ff595e', 'pie2': '#ff924c', 'pie3': '#ffca3a', 'pie4': '#c5ca30','pie5': '#8ac926', 'pie6': '#36949d', 'pie7': '#1982c4', 'pie8': '#4267ac','pie9': '#565aa0', 'pie10': '#6a4c93', 'pie11': '#b5179e', 'pie12': '#f15bb5','pieOpacity': '1', 'pieStrokeColor': '#00000022', 'pieOuterStrokeWidth': '0'}}}%%
 pie showData
     title Questions Solved by Topic
-    "DSA-DOUBT: 2-d-Array" : 6
+    "DSA-DOUBT: 2-d-Array" : 7
     "DSA-DOUBT: ARRAY Questions" : 58
     "DSA-DOUBT: Dynamic-Prog" : 13
     "DSA-DOUBT: Graphs" : 4
@@ -35,7 +35,7 @@ pie showData
     "DSA-DOUBT: Number system" : 6
     "DSA-DOUBT: Queue" : 4
     "DSA-DOUBT: Recursion" : 7
-    "DSA-DOUBT: Stacks " : 13
+    "DSA-DOUBT: Stacks " : 14
     "DSA-DOUBT: Strings" : 22
     "DSA-DOUBT: Trees" : 35
     "DSA-NO-DOUBT: 2-d-array.cpp" : 2
@@ -48,13 +48,13 @@ pie showData
     "SQL: nth-heighest" : 3
 ```
 
-### DSA-DOUBT (202)
+### DSA-DOUBT (204)
 
 <div align="center">
 
 | Topic | Count |
 |---|---|
-| 2-d-Array | 6 |
+| 2-d-Array | 7 |
 | ARRAY Questions | 58 |
 | Dynamic-Prog | 13 |
 | Graphs | 4 |
@@ -63,7 +63,7 @@ pie showData
 | Number system | 6 |
 | Queue | 4 |
 | Recursion | 7 |
-| Stacks  | 13 |
+| Stacks  | 14 |
 | Strings | 22 |
 | Trees | 35 |
 
